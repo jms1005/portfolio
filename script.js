@@ -107,14 +107,14 @@ revealTargets.forEach((el) => observer.observe(el));
 
     currentUrl = url;
     pdfDoc = null;
-    pageEl.textContent = '불러오는 중…';
+    pageEl.textContent = 'Loading…';
 
     pdfjsLib.getDocument(url).promise.then((doc) => {
       pdfDoc = doc;
       renderPage(1);
     }).catch((err) => {
       console.error('PDF load failed', err);
-      pageEl.textContent = 'PDF를 불러오지 못했습니다.';
+      pageEl.textContent = 'Failed to load the PDF.';
     });
   }
 
