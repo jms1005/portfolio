@@ -1,57 +1,54 @@
-# Portfolio
+# Jeon Min soo
 
 > Passionate about Physical AI and Robotics — aspiring to bring intelligence into the physical world.
 
-Portfolio site of Jeon Min soo (Convergence Electronic Engineering, Hanyang University)
+Undergraduate student at Hanyang University, majoring in Convergence Electronic Engineering.
 
-**🔗 https://jms1005.github.io/portfolio/**
+### 🔗 **[View Portfolio → jms1005.github.io/portfolio](https://jms1005.github.io/portfolio/)**
 
 ## About
 
-A personal portfolio site for Jeon Min soo, an undergraduate student at Hanyang University majoring in Convergence Electronic Engineering, passionate about Physical AI and Robotics and aspiring to become an engineer who brings intelligence into the physical world. It collects the coursework and projects built across hardware and software — circuit design, embedded programming, and sensor signal processing. The site is a single-page responsive website covering an introduction, tech stack, projects, and contact details.
+I'm an undergraduate student at Hanyang University, majoring in Convergence Electronic Engineering. I'm passionate about Physical AI and Robotics, and aspire to become an engineer who brings intelligence into the physical world. I work across both hardware and software, from bare-metal firmware and sensor signal processing up to robot learning.
 
-## Tech Stack
+## Research Experience
 
-- **HTML5** — semantic markup
-- **CSS3** — responsive layout built on Flexbox/Grid, scroll-reveal animations
-- **JavaScript (Vanilla)** — no frameworks, plain JS only
-  - scroll-reveal animations based on `IntersectionObserver`
-  - navigation toggle for mobile
-- **[PDF.js](https://mozilla.github.io/pdf.js/)** (CDN) — an in-page viewer for paging through project presentation PDFs in a modal, without leaving the page
-- **Google Fonts** — IBM Plex Sans / IBM Plex Sans KR
-- **GitHub Pages** — static site hosting
+**DGIST — ROBIN Lab**  
+*Winter Research Intern | Dec. 2026 – Present*
 
-## Features
+- Exploring robot learning from human demonstrations
+- Studying reinforcement learning and imitation learning for robotic manipulation
 
-- Responsive layout, including a hamburger menu on mobile
-- Reveal animation that brings sections and cards in one after another on scroll
-- In-app PDF viewer, opened from a project card, with page navigation by click, keyboard (←/→), and touch swipe
-- ARIA attributes applied for accessibility (menu, modal, and so on)
+## Projects
 
-## Project Structure
+**[LED PEDD Liquid Optical Analyzer](https://github.com/jms1005/COSS_LED_PEDD_analyzer)**  
+*2026 COSS Next-Generation Semiconductor MCU Application Contest*
 
-```
-├── index.html           # redirects immediately to Jeonminsoo.html
-├── Jeonminsoo.html      # main portfolio page
-├── styles.css           # full stylesheet
-├── script.js            # navigation, scroll animation, PDF viewer logic
-└── assets/
-    ├── GRUTT.pdf             # GRUTT project presentation
-    ├── project-grutt.png     # GRUTT project thumbnail
-    ├── project-pedd.png      # LED PEDD analyzer system block diagram
-    └── project-knock2fa.png  # knock2fa system block diagram
-```
+Identifies liquid samples using the PEDD scheme, in which an LED serves as both emitter and photodetector — four LEDs, no photodiode. Measures the discharge time of a reverse-biased LED with the Analog Comparator and Timer1 input capture to build an R·G·B optical fingerprint, then classifies on-chip in 32-bit integer arithmetic with no floating point.
 
-## Sections
+`ATmega328P` `Bare-metal C` `Analog Comparator` `Timer1 Input Capture` `I²C OLED`
 
-1. **About** — introduction, experience (winter research intern at DGIST Robin Lab), education
-2. **Skills** — languages (C, Java, Verilog, Python), tools (Git, Microchip Studio, AVR/ATmega328P, Arduino, Visual Studio, VS Code), interests (Physical AI, robotics, embedded systems, bare-metal firmware, hardware design, sensor signal processing, semiconductors)
-3. **Projects**
-   - [LED PEDD Liquid Optical Analyzer](https://github.com/jms1005/COSS_LED_PEDD_analyzer) — entry for the 2026 COSS Next-Generation Semiconductor MCU Application Contest. A bare-metal ATmega328P system that identifies liquid samples using the PEDD scheme, in which an LED serves as both emitter and detector
-   - [knock2fa](https://github.com/jms1005/COSS_KNOCK2FA) — a lock that authenticates with two factors, reading a button sequence (knowledge) and a knock rhythm (behavior) independently on separate peripherals
-   - [GRUTT](https://github.com/gyuwon000921/grutt) — a gamification platform for houseplant care (hardware design for a sensor-based smart pot, plus user platform development)
-4. **Contact** — email, GitHub
+**[knock2fa](https://github.com/jms1005/COSS_KNOCK2FA)**  
+*2026 COSS Next-Generation Semiconductor MCU Application Contest*
 
-## Deployment
+A two-factor lock that reads something you know (a button sequence) and something you do (a knock rhythm) independently on separate peripherals, unlocking only when both point to the same user. Captures knock timing at 500 ns resolution by wiring the comparator output straight into Timer1 input capture, and compares rhythms as tempo-normalized ratio vectors so the same pattern is recognized even when tapped faster.
 
-Hosted statically through GitHub Pages; pushing to the `main` branch publishes automatically.
+`ATmega328P` `Bare-metal C` `Piezo Sensor` `EEPROM` `Two-Factor Auth`
+
+**[GRUTT](https://github.com/gyuwon000921/grutt)**  
+*Team project, Techno-Management course*
+
+A gamification platform that turns caring for a houseplant into a game. Responsible for the hardware design and fabrication of the sensor-based smart pot, together with the user platform development.
+
+`Arduino` `Hardware Design` `Gamification` `Team Project`
+
+## Skills
+
+- **Languages** — C, Verilog, Python, Java
+- **Embedded & Hardware** — AVR / ATmega328P bare-metal firmware, Analog Comparator, Timer input capture, I²C, EEPROM, sensor circuit design and fabrication
+- **Tools** — Microchip Studio, Arduino, Git, Visual Studio, VS Code
+- **Interests** — Physical AI, Robotics, Reinforcement Learning, Imitation Learning, Embedded Systems, Sensor Signal Processing
+
+## Contact
+
+- **Email** — jms1005@hanyang.ac.kr
+- **GitHub** — [github.com/jms1005](https://github.com/jms1005)
