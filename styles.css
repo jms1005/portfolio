@@ -104,10 +104,9 @@ img { max-width: 100%; display: block; }
 }
 
 /* ---------- 01 · Profile ---------- */
+/* Height follows the content: a viewport-relative minimum would open a gap
+   above Research Interests that grows with the monitor. */
 .profile {
-  min-height: 60vh;
-  display: flex;
-  align-items: center;
   padding-top: calc(var(--header-h) + 56px);
   padding-bottom: 56px;
 }
@@ -169,7 +168,7 @@ img { max-width: 100%; display: block; }
 
 /* ---------- Sections ---------- */
 .section {
-  padding: 80px 0;
+  padding: 56px 0;
   scroll-margin-top: var(--header-h);
 }
 
@@ -179,26 +178,17 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--color-border);
 }
 
-.section__label {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--color-text-muted);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: 10px;
-}
-
 .section__title {
   font-size: clamp(1.4rem, 2.6vw, 1.75rem);
   font-weight: 600;
   letter-spacing: -0.02em;
-  margin-bottom: 28px;
+  margin-bottom: 20px;
 }
 
 .section__lead {
   color: var(--color-text-muted);
   max-width: 64ch;
-  margin-bottom: 28px;
+  margin-bottom: 22px;
 }
 
 /* ---------- 02 · Research Interests ---------- */
@@ -453,7 +443,7 @@ img { max-width: 100%; display: block; }
 
   .nav-toggle { display: flex; }
 
-  .profile { min-height: 0; padding-top: calc(var(--header-h) + 40px); }
+  .profile { padding-top: calc(var(--header-h) + 40px); }
 
   .profile__inner {
     grid-template-columns: 1fr;
@@ -466,7 +456,7 @@ img { max-width: 100%; display: block; }
     width: 128px;
   }
 
-  .section { padding: 60px 0; }
+  .section { padding: 44px 0; }
   .project-item__thumb { max-width: none; }
 }
 
