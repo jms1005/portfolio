@@ -13,7 +13,7 @@ I'm an undergraduate student at Hanyang University, majoring in Convergence Elec
 ## Research Experience
 
 **DGIST — ROBIN Lab**  
-*Winter Research Intern | Dec. 2026 – Present*
+*Winter Research Intern | Dec 2026 – Feb 2027*
 
 - Exploring robot learning from human demonstrations
 - Studying reinforcement learning and imitation learning for robotic manipulation
