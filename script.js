@@ -26,7 +26,7 @@ window.addEventListener('scroll', () => {
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Scroll-reveal animation
-const revealTargets = document.querySelectorAll('.section, .project-card, .skill-card, .contact-card');
+const revealTargets = document.querySelectorAll('.section, .project-item');
 revealTargets.forEach((el) => el.classList.add('reveal'));
 
 const observer = new IntersectionObserver(
@@ -42,6 +42,42 @@ const observer = new IntersectionObserver(
 );
 
 revealTargets.forEach((el) => observer.observe(el));
+
+// Image lightbox — the block diagrams are unreadable at thumbnail size
+(function () {
+  const modal = document.getElementById('imgModal');
+  if (!modal) return;
+
+  const titleEl = document.getElementById('imgModalTitle');
+  const imgEl = document.getElementById('imgModalImage');
+
+  function close() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.js-img-trigger').forEach((el) => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const title = el.getAttribute('data-title') || '';
+      imgEl.src = el.getAttribute('data-img');
+      imgEl.alt = title;
+      titleEl.textContent = title;
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  modal.querySelectorAll('[data-img-close]').forEach((el) => {
+    el.addEventListener('click', close);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) close();
+  });
+})();
 
 // PDF slide viewer modal
 (function () {

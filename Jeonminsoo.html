@@ -3,22 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jeon Min soo | Portfolio</title>
-<meta name="description" content="Portfolio of Jeon Min soo — Convergence Electronic Engineering, Hanyang University. Passionate about Physical AI and Robotics.">
+<title>Minsoo Jeon | Portfolio</title>
+<meta name="description" content="Minsoo Jeon — Undergraduate student in Convergence Electronic Engineering, Hanyang University. Research interests in robot learning, robotic manipulation, and embedded systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="header" id="header">
   <div class="container header__inner">
-    <a href="#home" class="logo">Jeon Min soo</a>
+    <a href="#home" class="logo">Minsoo Jeon</a>
     <nav class="nav" id="nav">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
@@ -29,175 +31,180 @@
 
 <main>
 
-  <!-- Hero -->
-  <section class="hero" id="home">
-    <div class="container hero__inner">
-      <p class="hero__eyebrow">Hello, I'm</p>
-      <h1 class="hero__title">Jeon Min soo</h1>
-      <p class="hero__subtitle">Convergence Electronic Engineering · Hanyang University</p>
-      <p class="hero__desc">
-        Passionate about Physical AI and Robotics, aspiring to bring intelligence into the physical world.
+  <!-- 01 · Profile -->
+  <section class="profile" id="home">
+    <div class="container profile__inner">
+      <div class="profile__text">
+      <h1 class="profile__name">Minsoo Jeon</h1>
+      <p class="profile__affil">
+        Undergraduate Student<br>
+        Department of Convergence Electronic Engineering<br>
+        Hanyang University
       </p>
-      <div class="hero__actions">
-        <a href="#projects" class="btn btn--primary">View Projects</a>
-        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      <p class="profile__bio">
+        I am currently a winter research intern at
+        <a href="#experience" class="link-inline">DGIST ROBIN Lab</a>, exploring how robots
+        can learn manipulation skills from human demonstrations.
+      </p>
+      <p class="profile__bio">
+        My research interests include robot learning, robotic manipulation,
+        and embedded systems.
+      </p>
+      <p class="profile__links">
+        <a href="mailto:jms1005@hanyang.ac.kr">Email <span aria-hidden="true">&#8599;</span></a>
+        <span class="profile__sep" aria-hidden="true">/</span>
+        <a href="https://github.com/jms1005" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+      </p>
+      </div>
+
+      <div class="profile__photo">
+        <img src="assets/profile.png" width="413" height="531" alt="Portrait of Minsoo Jeon">
       </div>
     </div>
-    <a href="#about" class="scroll-cue" aria-label="Scroll down">
-      <span></span>
-    </a>
   </section>
 
-  <!-- About -->
-  <section class="section" id="about">
+  <!-- 02 · Research Interests -->
+  <section class="section" id="research">
     <div class="container">
-      <p class="section__label">01 · About</p>
-      <h2 class="section__title">About Me</h2>
+      <p class="section__label">02 &middot; Research Interests</p>
+      <h2 class="section__title">Research Interests</h2>
 
-      <div class="about__grid">
-        <div class="about__text">
-          <p>
-            I&rsquo;m an undergraduate student at Hanyang University, majoring in
-            Convergence Electronic Engineering.
-          </p>
-          <p>
-            I&rsquo;m passionate about Physical AI and Robotics, and aspire to become an
-            engineer who brings intelligence into the physical world.
-          </p>
-        </div>
+      <p class="section__lead">
+        I want to build robots that acquire manipulation skills from human behavior,
+        and I approach that goal from both ends &mdash; the learning algorithm and the
+        hardware the robot actually runs on.
+      </p>
 
-        <div class="about__info">
-          <h3 class="about__info-title">Experience</h3>
-          <ul class="timeline">
-            <li class="timeline__item">
-              <span class="timeline__date">Dec 2026 – Feb 2027</span>
-              <span class="timeline__main">Winter Research Intern, DGIST ROBIN Lab</span>
-              <span class="timeline__sub">Daegu Gyeongbuk Institute of Science and Technology · Undergraduate Research Intern</span>
-              <ul class="timeline__points">
-                <li>Exploring robot learning from human demonstrations</li>
-                <li>Studying reinforcement learning and imitation learning for robotic manipulation</li>
-              </ul>
-            </li>
-          </ul>
-
-          <h3 class="about__info-title about__info-title--spaced">Education</h3>
-          <ul class="timeline">
-            <li class="timeline__item">
-              <span class="timeline__date">Present</span>
-              <span class="timeline__main">Hanyang University, Convergence Electronic Engineering</span>
-              <span class="timeline__sub">B.S. in progress</span>
-            </li>
-          </ul>
-        </div>
-      </div>
+      <ul class="interest-list">
+        <li>
+          <strong>Robot Learning</strong>
+          <span>
+            Learning manipulation policies from human demonstrations, through
+            imitation learning and reinforcement learning.
+          </span>
+        </li>
+        <li>
+          <strong>Robotic Manipulation</strong>
+          <span>
+            Contact-rich manipulation, and how a learned policy generalizes to objects
+            and configurations it has not seen during training.
+          </span>
+        </li>
+        <li>
+          <strong>Physical AI &amp; Embedded Systems</strong>
+          <span>
+            Closing the gap between a learned policy and the physical machine &mdash;
+            bare-metal firmware, sensor signal processing, and real-time constraints
+            on resource-limited hardware.
+          </span>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <!-- Skills -->
-  <section class="section section--alt" id="skills">
+  <!-- 03 · Experience -->
+  <section class="section section--alt" id="experience">
     <div class="container">
-      <p class="section__label">02 · Skills</p>
-      <h2 class="section__title">Tech Stack</h2>
+      <p class="section__label">03 &middot; Experience</p>
+      <h2 class="section__title">Experience</h2>
 
-      <div class="skills__grid">
-        <div class="skill-card">
-          <h3>Languages</h3>
-          <ul class="tag-list">
-            <li>C</li><li>Java</li><li>Verilog</li><li>Python</li>
+      <ul class="timeline">
+        <li class="timeline__item">
+          <span class="timeline__date">Dec 2026 &ndash; Feb 2027</span>
+          <span class="timeline__main">Winter Research Intern, DGIST ROBIN Lab</span>
+          <span class="timeline__sub">Daegu Gyeongbuk Institute of Science and Technology &middot; Undergraduate Research Intern</span>
+          <ul class="timeline__points">
+            <li>Exploring robot learning from human demonstrations</li>
+            <li>Studying reinforcement learning and imitation learning for robotic manipulation</li>
           </ul>
-        </div>
-        <div class="skill-card">
-          <h3>Tools &amp; Platforms</h3>
-          <ul class="tag-list">
-            <li>Git</li><li>Microchip Studio</li><li>AVR / ATmega328P</li><li>Arduino</li><li>Visual Studio</li><li>VS Code</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <h3>Interests</h3>
-          <ul class="tag-list">
-            <li>Physical AI</li><li>Robotics</li><li>Embedded Systems</li><li>Bare-metal Firmware</li><li>Hardware Design</li><li>Sensor Signal Processing</li><li>Semiconductors</li>
-          </ul>
-        </div>
-      </div>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <!-- Projects -->
+  <!-- 04 · Selected Projects -->
   <section class="section" id="projects">
     <div class="container">
-      <p class="section__label">03 · Projects</p>
+      <p class="section__label">04 &middot; Selected Projects</p>
       <h2 class="section__title">Selected Projects</h2>
 
-      <div class="projects__grid">
+      <div class="projects__list">
 
-        <article class="project-card">
-          <a href="assets/GRUTT.pdf" target="_blank" rel="noopener" class="project-card__thumb project-card__thumb--img js-pdf-trigger" data-pdf="assets/GRUTT.pdf" data-title="GRUTT · Final Presentation, Techno-Management">
+        <article class="project-item">
+          <a href="assets/project-pedd.png" target="_blank" rel="noopener" class="project-item__thumb project-item__thumb--diagram js-img-trigger" data-img="assets/project-pedd.png" data-title="LED PEDD · System block diagram">
+            <img src="assets/project-pedd.png" alt="System block diagram of the LED PEDD liquid optical analyzer">
+            <span class="project-item__zoom">Enlarge</span>
+          </a>
+          <div class="project-item__body">
+            <h3>LED PEDD &middot; Low-Cost Liquid Optical Analyzer</h3>
+            <p class="project-item__venue">2026 COSS Next-Generation Semiconductor MCU Application Contest</p>
+            <p>
+              Identifies liquid samples using the PEDD scheme, in which an LED serves as
+              both emitter and photodetector &mdash; four LEDs, no photodiode. The detecting
+              LED is charged under reverse bias, and its discharge time is measured with the
+              Analog Comparator and Timer1 input capture to build an R&middot;G&middot;B optical
+              fingerprint vector. Classification runs on-chip in 32-bit integer arithmetic,
+              with no floating point.
+            </p>
+            <ul class="tag-list">
+              <li>ATmega328P</li><li>Bare-metal C</li><li>Analog Comparator</li><li>Timer1 Input Capture</li><li>I&sup2;C OLED</li><li>Microchip Studio</li>
+            </ul>
+            <p class="project-item__links">
+              <a href="https://github.com/jms1005/COSS_LED_PEDD_analyzer" target="_blank" rel="noopener">GitHub</a>
+              <span class="project-item__sep" aria-hidden="true">/</span>
+              <a href="assets/project-pedd.png" target="_blank" rel="noopener" class="js-img-trigger" data-img="assets/project-pedd.png" data-title="LED PEDD · System block diagram">Block Diagram</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <a href="assets/project-knock2fa.png" target="_blank" rel="noopener" class="project-item__thumb project-item__thumb--diagram js-img-trigger" data-img="assets/project-knock2fa.png" data-title="knock2fa · System block diagram">
+            <img src="assets/project-knock2fa.png" alt="System block diagram of the knock2fa two-factor lock">
+            <span class="project-item__zoom">Enlarge</span>
+          </a>
+          <div class="project-item__body">
+            <h3>knock2fa &middot; Two-Factor Lock from Button Sequence and Knock Rhythm</h3>
+            <p class="project-item__venue">2026 COSS Next-Generation Semiconductor MCU Application Contest</p>
+            <p>
+              Reads something you know (a button sequence) and something you do (a knock
+              rhythm) independently on separate peripherals, and unlocks only when both
+              point to the same user. Knock timing is captured at 500&nbsp;ns resolution by
+              wiring the comparator output straight into Timer1 input capture, and rhythms
+              are compared as tempo-normalized ratio vectors, so the same pattern is
+              recognized even when tapped a little faster. The classification module from
+              the PEDD project was reused as is.
+            </p>
+            <ul class="tag-list">
+              <li>ATmega328P</li><li>Bare-metal C</li><li>Piezo Sensor</li><li>EEPROM</li><li>Two-Factor Auth</li><li>Microchip Studio</li>
+            </ul>
+            <p class="project-item__links">
+              <a href="https://github.com/jms1005/COSS_KNOCK2FA" target="_blank" rel="noopener">GitHub</a>
+              <span class="project-item__sep" aria-hidden="true">/</span>
+              <a href="assets/project-knock2fa.png" target="_blank" rel="noopener" class="js-img-trigger" data-img="assets/project-knock2fa.png" data-title="knock2fa · System block diagram">Block Diagram</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <a href="assets/GRUTT.pdf" target="_blank" rel="noopener" class="project-item__thumb js-pdf-trigger" data-pdf="assets/GRUTT.pdf" data-title="GRUTT · Final Presentation, Techno-Management">
             <img src="assets/project-grutt.png" alt="GRUTT project presentation slide">
           </a>
-          <div class="project-card__body">
-            <h3>GRUTT · Gamification Platform for Houseplant Care</h3>
+          <div class="project-item__body">
+            <h3>GRUTT &middot; Gamification Platform for Houseplant Care</h3>
+            <p class="project-item__venue">Team project, Techno-Management course</p>
             <p>
-              A team project from the Techno-Management course, where we designed GRUTT,
-              a gamification platform that turns caring for a houseplant into a game.
+              A gamification platform that turns caring for a houseplant into a game.
               I was responsible for the hardware design and fabrication of the
               sensor-based smart pot, together with the user platform development.
             </p>
-            <ul class="tag-list tag-list--sm">
-              <li>Gamification</li><li>Hardware Design</li><li>Arduino</li><li>Team Project</li>
+            <ul class="tag-list">
+              <li>Arduino</li><li>Hardware Design</li><li>Gamification</li><li>Team Project</li>
             </ul>
-            <div class="project-card__links">
-              <a href="assets/GRUTT.pdf" target="_blank" rel="noopener" class="link js-pdf-trigger" data-pdf="assets/GRUTT.pdf" data-title="GRUTT · Final Presentation, Techno-Management">View Slides →</a>
-              <a href="https://github.com/gyuwon000921/grutt" target="_blank" rel="noopener" class="link">GitHub →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a href="https://github.com/jms1005/COSS_LED_PEDD_analyzer" target="_blank" rel="noopener" class="project-card__thumb project-card__thumb--img project-card__thumb--diagram">
-            <img src="assets/project-pedd.png" alt="System block diagram of the LED PEDD liquid optical analyzer">
-          </a>
-          <div class="project-card__body">
-            <h3>LED PEDD · Low-Cost Liquid Optical Analyzer</h3>
-            <p>
-              An entry for the 2026 COSS Next-Generation Semiconductor MCU Application
-              Contest. Using the PEDD scheme, in which an LED serves as both emitter and
-              photodetector, it identifies liquid samples with four LEDs alone and no
-              photodiode. The detecting LED is charged under reverse bias, and its
-              discharge time is measured with the Analog Comparator and Timer1 input
-              capture to build an R·G·B optical fingerprint vector. Classification runs
-              on-chip in 32-bit integer arithmetic, with no floating point.
+            <p class="project-item__links">
+              <a href="assets/GRUTT.pdf" target="_blank" rel="noopener" class="js-pdf-trigger" data-pdf="assets/GRUTT.pdf" data-title="GRUTT · Final Presentation, Techno-Management">Slides</a>
+              <span class="project-item__sep" aria-hidden="true">/</span>
+              <a href="https://github.com/gyuwon000921/grutt" target="_blank" rel="noopener">GitHub</a>
             </p>
-            <ul class="tag-list tag-list--sm">
-              <li>ATmega328P</li><li>Bare-metal C</li><li>Analog Comparator</li><li>Timer1 Input Capture</li><li>I²C OLED</li>
-            </ul>
-            <div class="project-card__links">
-              <a href="https://github.com/jms1005/COSS_LED_PEDD_analyzer" target="_blank" rel="noopener" class="link">GitHub →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a href="https://github.com/jms1005/COSS_KNOCK2FA" target="_blank" rel="noopener" class="project-card__thumb project-card__thumb--img project-card__thumb--diagram">
-            <img src="assets/project-knock2fa.png" alt="System block diagram of the knock2fa two-factor lock">
-          </a>
-          <div class="project-card__body">
-            <h3>knock2fa · Two-Factor Lock from Button Sequence and Knock Rhythm</h3>
-            <p>
-              A second system built for the same contest. It reads something you know
-              (a button sequence) and something you do (a knock rhythm) independently on
-              separate peripherals, and unlocks only when both point to the same user.
-              Knock timing is captured at 500 ns resolution by wiring the comparator
-              output straight into Timer1 input capture, and rhythms are compared as
-              tempo-normalized ratio vectors, so the same pattern is recognized even when
-              tapped a little faster. The classification module from the PEDD project was
-              reused as is.
-            </p>
-            <ul class="tag-list tag-list--sm">
-              <li>ATmega328P</li><li>Bare-metal C</li><li>Piezo Sensor</li><li>EEPROM</li><li>Two-Factor Auth</li>
-            </ul>
-            <div class="project-card__links">
-              <a href="https://github.com/jms1005/COSS_KNOCK2FA" target="_blank" rel="noopener" class="link">GitHub →</a>
-            </div>
           </div>
         </article>
 
@@ -205,23 +212,61 @@
     </div>
   </section>
 
-  <!-- Contact -->
+  <!-- 05 · Education -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <p class="section__label">05 &middot; Education</p>
+      <h2 class="section__title">Education</h2>
+
+      <ul class="timeline">
+        <li class="timeline__item">
+          <span class="timeline__date">Present</span>
+          <span class="timeline__main">Hanyang University, Convergence Electronic Engineering</span>
+          <span class="timeline__sub">B.S. in progress</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 06 · Technical Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <p class="section__label">06 &middot; Technical Skills</p>
+      <h2 class="section__title">Technical Skills</h2>
+
+      <dl class="def-list">
+        <div class="def-list__row">
+          <dt>Languages</dt>
+          <dd>C, Python, Verilog, Java</dd>
+        </div>
+        <div class="def-list__row">
+          <dt>Embedded &amp; Tools</dt>
+          <dd>AVR / ATmega328P, Arduino, Git</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 07 · Contact -->
   <section class="section section--alt" id="contact">
     <div class="container">
-      <p class="section__label">04 · Contact</p>
-      <h2 class="section__title">Get in Touch</h2>
-      <p class="contact__desc">If you have a question or would like to work together, feel free to reach out anytime.</p>
+      <p class="section__label">07 &middot; Contact</p>
+      <h2 class="section__title">Contact</h2>
 
-      <div class="contact__grid">
-        <a href="mailto:jms1005@hanyang.ac.kr" class="contact-card">
-          <span class="contact-card__label">Email</span>
-          <span class="contact-card__value">jms1005@hanyang.ac.kr</span>
-        </a>
-        <a href="https://github.com/jms1005" target="_blank" rel="noopener" class="contact-card">
-          <span class="contact-card__label">GitHub</span>
-          <span class="contact-card__value">github.com/jms1005</span>
-        </a>
-      </div>
+      <p class="section__lead">
+        If you have a question or would like to work together, feel free to reach out anytime.
+      </p>
+
+      <dl class="def-list">
+        <div class="def-list__row">
+          <dt>Email</dt>
+          <dd><a href="mailto:jms1005@hanyang.ac.kr" class="link-inline">jms1005@hanyang.ac.kr</a></dd>
+        </div>
+        <div class="def-list__row">
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/jms1005" target="_blank" rel="noopener" class="link-inline">github.com/jms1005</a></dd>
+        </div>
+      </dl>
     </div>
   </section>
 
@@ -229,10 +274,23 @@
 
 <footer class="footer">
   <div class="container footer__inner">
-    <p>&copy; <span id="year"></span> Jeon Min soo. All rights reserved.</p>
-    <a href="#home" class="footer__top">Top ↑</a>
+    <p>&copy; <span id="year"></span> Minsoo Jeon</p>
+    <a href="#home" class="footer__top">Top &uarr;</a>
   </div>
 </footer>
+
+<div class="pdf-modal" id="imgModal" aria-hidden="true">
+  <div class="pdf-modal__backdrop" data-img-close></div>
+  <div class="pdf-modal__dialog" role="dialog" aria-modal="true" aria-label="Diagram viewer">
+    <div class="pdf-modal__header">
+      <span class="pdf-modal__title" id="imgModalTitle"></span>
+      <button type="button" class="pdf-modal__close" data-img-close aria-label="Close">&#10005;</button>
+    </div>
+    <div class="pdf-modal__viewport pdf-modal__viewport--img">
+      <img id="imgModalImage" src="" alt="">
+    </div>
+  </div>
+</div>
 
 <div class="pdf-modal" id="pdfModal" aria-hidden="true">
   <div class="pdf-modal__backdrop" data-pdf-close></div>
@@ -240,12 +298,12 @@
     <div class="pdf-modal__header">
       <span class="pdf-modal__title" id="pdfModalTitle"></span>
       <span class="pdf-modal__page" id="pdfModalPage"></span>
-      <button type="button" class="pdf-modal__close" data-pdf-close aria-label="Close">✕</button>
+      <button type="button" class="pdf-modal__close" data-pdf-close aria-label="Close">&#10005;</button>
     </div>
     <div class="pdf-modal__viewport">
-      <button type="button" class="pdf-modal__nav pdf-modal__nav--prev" id="pdfPrev" aria-label="Previous page">‹</button>
+      <button type="button" class="pdf-modal__nav pdf-modal__nav--prev" id="pdfPrev" aria-label="Previous page">&lsaquo;</button>
       <canvas id="pdfCanvas"></canvas>
-      <button type="button" class="pdf-modal__nav pdf-modal__nav--next" id="pdfNext" aria-label="Next page">›</button>
+      <button type="button" class="pdf-modal__nav pdf-modal__nav--next" id="pdfNext" aria-label="Next page">&rsaquo;</button>
     </div>
   </div>
 </div>
