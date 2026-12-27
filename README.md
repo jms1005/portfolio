@@ -44,7 +44,7 @@
 
 ## Sections
 
-1. **About** — 자기소개 및 학력
+1. **About** — 자기소개, 경력(DGIST Robin Lab 동계 인턴), 학력
 2. **Skills** — 사용 언어(C, Java, Verilog, Python), 도구(Git, Microchip Studio, AVR/ATmega328P, Arduino, Visual Studio, VS Code), 관심 분야(임베디드 시스템, 베어메탈 펌웨어, 하드웨어 설계, 반도체, 센서 신호처리, 게이미피케이션)
 3. **Projects**
    - [LED PEDD 액체 광학 분석기](https://github.com/jms1005/COSS_LED_PEDD_analyzer) — 2026 COSS 차세대반도체 MCU 응용 경진대회 출품작. LED를 발광·검출 소자로 함께 쓰는 PEDD 방식으로 액체 시료를 판별하는 ATmega328P 베어메탈 시스템

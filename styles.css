@@ -290,6 +290,8 @@ img { max-width: 100%; display: block; }
   color: var(--color-text-muted);
 }
 
+.about__info-title--spaced { margin-top: 36px; }
+
 .timeline__item {
   display: flex;
   flex-direction: column;
